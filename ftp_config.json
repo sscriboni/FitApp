@@ -1,0 +1,10 @@
+{
+  "host": "ftp.scriboni.it",
+  "port": 21,
+  "username": "erscribo",
+  "password": "Afbacidki2Quigrois",
+  "remote_dir": "/public_html/app/fitapp",
+  "use_ftps": true,
+  "passive_mode": true,
+  "timeout": 30
+}
