@@ -1,0 +1,7 @@
+ftp_config.json
+.ftp_deploy_state.json
+__pycache__/
+*.pyc
+Fitdays-*.csv
+*.xls
+*.xlsx

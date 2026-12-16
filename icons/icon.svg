@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#0b1f10"/>
+      <stop offset="100%" stop-color="#040805"/>
+    </radialGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- Subtle Matrix digital rain columns -->
+  <g fill="#00ff41" opacity="0.22">
+    <rect x="52" y="44" width="8" height="22" rx="3"/>
+    <rect x="52" y="78" width="8" height="34" rx="3" opacity="0.7"/>
+    <rect x="52" y="126" width="8" height="14" rx="3" opacity="0.45"/>
+    <rect x="96" y="160" width="8" height="18" rx="3" opacity="0.5"/>
+    <rect x="96" y="190" width="8" height="44" rx="3" opacity="0.85"/>
+    <rect x="96" y="248" width="8" height="14" rx="3"/>
+    <rect x="140" y="64" width="8" height="30" rx="3" opacity="0.6"/>
+    <rect x="140" y="106" width="8" height="12" rx="3" opacity="0.35"/>
+    <rect x="140" y="340" width="8" height="38" rx="3" opacity="0.7"/>
+    <rect x="140" y="392" width="8" height="18" rx="3"/>
+    <rect x="364" y="72" width="8" height="20" rx="3" opacity="0.45"/>
+    <rect x="364" y="104" width="8" height="42" rx="3" opacity="0.8"/>
+    <rect x="364" y="348" width="8" height="28" rx="3" opacity="0.6"/>
+    <rect x="408" y="138" width="8" height="36" rx="3" opacity="0.7"/>
+    <rect x="408" y="186" width="8" height="18" rx="3" opacity="0.95"/>
+    <rect x="408" y="290" width="8" height="48" rx="3" opacity="0.65"/>
+    <rect x="408" y="350" width="8" height="14" rx="3"/>
+    <rect x="452" y="84" width="8" height="28" rx="3" opacity="0.5"/>
+    <rect x="452" y="126" width="8" height="40" rx="3" opacity="0.75"/>
+    <rect x="452" y="390" width="8" height="24" rx="3" opacity="0.65"/>
+  </g>
+  <!-- Crisp geometric Matrix "F" monogram -->
+  <g filter="url(#glow)">
+    <path d="M172 118 H344 V166 H224 V234 H322 V282 H224 V394 H172 Z" fill="#00ff41"/>
+    <rect x="336" y="346" width="22" height="48" rx="4" fill="#a8ffbe"/>
+  </g>
+</svg>
